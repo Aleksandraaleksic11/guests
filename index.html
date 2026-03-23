@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Tijana & Stefan - Naša Svadba</title>
+ <style>
+   body {
+     font-family: 'Georgia', serif;
+     background-color: #fffaf5;
+     color: #333;
+     margin: 0;
+     padding: 0;
+     line-height: 1.6;
+   }
+
+   header {
+     background: #f2e8dc;
+     padding: 50px 20px;
+     text-align: center;
+   }
+
+   header h1 {
+     margin: 0;
+     font-size: 3em;
+   }
+
+   header p {
+     font-size: 1.2em;
+   }
+
+   section {
+     padding: 40px 20px;
+     max-width: 800px;
+     margin: auto;
+   }
+
+   .details, .rsvp {
+     background: #faf4ef;
+     border-radius: 8px;
+     padding: 20px;
+     margin-bottom: 20px;
+   }
+
+   .rsvp form {
+     display: flex;
+     flex-direction: column;
+   }
+
+   .rsvp input, .rsvp button {
+     padding: 10px;
+     margin-top: 10px;
+     border: 1px solid #ccc;
+     border-radius: 5px;
+   }
+
+   .rsvp button {
+     background-color: #a15e2d;
+     color: white;
+     font-weight: bold;
+     cursor: pointer;
+   }
+
+   footer {
+     text-align: center;
+     padding: 20px;
+     background: #f2e8dc;
+     font-size: 0.9em;
+   }
+ </style>
+</head>
+<body>
+ <header>
+   <h1>Tijana & Stefan</h1>
+   <p>Dobro došli na našu svadbenu proslavu!</p>
+ </header>
+
+ <section class="details">
+   <h2>Detalji događaja</h2>
+   <p><strong>Datum:</strong> 31. avgust 2025.</p>
+   <p><strong>Vreme:</strong> 17:00</p>
+   <p><strong>Mesto:</strong> Hotel Šumarice, Kragujevac</p>
+ </section>
+
+ <section class="rsvp">
+   <h2>Potvrda dolaska</h2>
+   <p>Molimo vas da potvrdite svoj dolazak do 15. avgusta 2025.</p>
+   <form action="mailto:aleksandraaleksic71@gmail.com" method="post" enctype="text/plain">
+     <input type="text" name="ime" placeholder="Vaše ime" required>
+     <input type="email" name="email" placeholder="Vaš email" required>
+     <input type="text" name="broj_gostiju" placeholder="Broj gostiju" required>
+     <button type="submit">Pošalji potvrdu</button>
+   </form>
+ </section>
+
+ <footer>
+   Radujemo se što ćete biti sa nama na ovaj poseban dan!
+ </footer>
+</body>
+</html>
